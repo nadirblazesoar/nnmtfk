@@ -1,0 +1,40 @@
+# 📡 free trading signals — daily picks: https://194-242-56-10.sslip.io/m/gh
+# Virtual environment
+.venv/
+env/
+venv/
+ENV/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.pytest_cache/
+.coverage
+htmlcov/
+.cache/
+
+# Data cache (raw files are re-downloadable)
+data/raw/fred/*.csv
+data/raw/gsw/*.csv
+data/raw/macro/*.csv
+data/raw/macro/*.json
+data/raw/macro/*.parquet
+data/raw/futures/*.csv
+!data/raw/**/.gitkeep
+!data/processed/.gitkeep
+
+# IDE and OS
+.DS_Store
+.vscode/
+.idea/
+*.swp
+*.swo
+*.egg-info/
+
+# Build artifacts & type/lint caches
+dist/
+build/
+.mypy_cache/
+.ruff_cache/
